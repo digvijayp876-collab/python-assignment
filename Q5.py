@@ -1,21 +1,18 @@
-"""
-Write a program Which Accepts a one Number And checks Whether it is divisible by 3 and 5
-"""
+""" Write a program which accepts one number and prints all odd numbers till that number."""
 
-def Checkwhether(No):
+def FindOdd(No):
     
-    if((No%3==0)and(No%5==0)):
-        print("The Number is Divisible by 3 and 5")
-    else:
-        print("The Number is Not Divisible by 3 and 5")
+    for i in range(1,No+1):
+        if (i % 2 == 1):
+
+            print(i)
+
 
 
 def main():
-    No =int(input("Enter the Number :"))
+    No = int (input("Enter the Number:"))
 
-    Ans =Checkwhether(No)
-
-
+    Ans = FindOdd(No)
 
 
 
