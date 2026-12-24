@@ -1,20 +1,20 @@
 """
-Write a program which accepts one number and prints all even number till that number
+Write A program Which Accepts one Number And Prints Cube of that Number
+
 """
-def FindEven(No):
-    
-    for i in range(1,No+1):
-        if (i % 2 == 0):
+def Cube(No):
+    Result = 0
+    Result = No * No * No
 
-            print(i)
-
+    return Result
 
 
 def main():
-    No = int (input("Enter the Number:"))
+    No = int(input("Enter the Number:"))
 
-    Ans = FindEven(No)
+    Ans = Cube(No)
 
+    print("Cube of the Number is:",Ans)
 
 
 if __name__ == "__main__":

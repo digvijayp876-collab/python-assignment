@@ -1,23 +1,24 @@
 """
-write a program which accept number from user and return the factorial of that number.
+Write A program Which Accepts one Number And Prints Square of that Number
 """
 
-def Factorial(No):
-    Factorial = 1
-    for i in range (1,No+1):
-        Factorial = Factorial * i
-    return Factorial
+
+def Square(No):
+    Result = 0
+    Result = No *No
+    return Result
 
 
 def main():
-    No =int(input("Enter the Number:"))
 
-    Ans =Factorial(No)
+    No = int(input("Enter the Number"))
 
-    print("Factorial of the Given no is :",Ans)
+    Ans =Square(No)
 
+    print("Square of the given Number is:",Ans)
 
-
+    
+    
 
 if __name__ == "__main__":
     main()

@@ -1,24 +1,22 @@
 """
-write a program which accept number from user and return the sum of all natural numbers upto that number.
+Write A program which contains one Function ChkGreater() that accepts two Number And prints the Grater Number
 """
+def ChkGreater(No1,No2):
+    if (No1 > No2):
+        print(" Grater number is:",No1)
+    else:
+        print(" Grater number is:",No2)
 
-def SumNatural(No):
-    Sum = 0
-    for i in range(1,No+1):
-        Sum = Sum + i
-
-    return Sum
 
 
 def main():
-    No = int(input("Enter The Number:"))
+    
+    No1 = int(input("Enter the First Number:"))
 
-    Ans =SumNatural(No)
+    No2 = int(input("Enter the Second Number:"))
 
-
-    print("Sum of Natural Numbers upto",No,"is:",Ans)
-
-
+    
+    ChkGreater(No1, No2)
 
 
 

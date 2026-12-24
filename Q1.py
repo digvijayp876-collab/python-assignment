@@ -1,19 +1,18 @@
 """
-Write a program which accepts one Number and Print Multiplication table of that Number
-"""
-def Multiplicationtable(No):
-    for i in range (1,11):
-        
-        Result =No * i
+Write a Program Which Contains One Function named as () that prints "Jay Ganesh " on Cosole
 
-        print(Result)
+"""
+def Display():
+    print("Jay Ganesh...")
+
+
 
 def main():
-    No =int(input("Enter the Number:"))
+    Display()
 
 
-    Ans = Multiplicationtable(No)
 
 
-if __name__ == "__main__":
+
+if __name__  == "__main__":
     main()
